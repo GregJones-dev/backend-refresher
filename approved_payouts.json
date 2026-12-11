@@ -1,0 +1,17 @@
+[
+    {
+        "transaction_id": "TX-901",
+        "client": "Alpha_Corp",
+        "amount": 14500.0
+    },
+    {
+        "transaction_id": "TX-903",
+        "client": "Gamma_Inc",
+        "amount": 28900.0
+    },
+    {
+        "transaction_id": "TX-905",
+        "client": "Delta_Logistics",
+        "amount": 51200.75
+    }
+]
